@@ -1,4 +1,4 @@
-## Infos zu dem fach IT Fach von Herr Posselt 
+## Material
 
 Schulportal:
 https://login.schulportal.hessen.de/?url=aHR0cHM6Ly9jb25uZWN0LnNjaHVscG9ydGFsLmhlc3Nlbi5kZS8=&skin=sp&i=109708
