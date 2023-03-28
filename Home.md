@@ -6,6 +6,9 @@ https://login.schulportal.hessen.de/?url=aHR0cHM6Ly9jb25uZWN0LnNjaHVscG9ydGFsLmh
 Moodel:
 https://hbs-moodle.de/course/view.php?id=1038
 
+Discord:
+https://discord.gg/Ycnu4qYsMA
+
 # Lernen
 
 Youtube:
